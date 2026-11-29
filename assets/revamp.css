@@ -959,8 +959,8 @@ section {
 .rules-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: 1fr;
   gap: 1.4rem;
-  align-items: start;
 }
 
 .rule-card {
@@ -1930,7 +1930,7 @@ section {
   .services-grid { grid-template-columns: 1fr; }
   .documents-grid { grid-template-columns: 1fr; }
   .info-grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
-  .rules-grid { grid-template-columns: 1fr; }
+  .rules-grid { grid-template-columns: 1fr; grid-auto-rows: auto; }
   .about-grid { grid-template-columns: 1fr; }
   .about-visual { order: -1; width: min(100%, 360px); margin: 0 auto; }
   .about-lists { grid-template-columns: 1fr; }
