@@ -649,7 +649,8 @@ section {
 }
 
 /* Button centred on the seam between two sections */
-#services {
+#services,
+#facilities {
   position: relative;
 }
 
@@ -669,7 +670,8 @@ section {
   text-align: center;
 }
 
-#facilities {
+#facilities,
+#documents {
   padding-top: 6rem;
 }
 
@@ -1951,7 +1953,8 @@ section {
   .trust-item + .trust-item { border-left: 0; border-top: 1px solid rgba(250, 244, 236, 0.18); padding-top: 0.9rem; }
   .trust-inner { flex-direction: column; }
   .section { padding: 3.2rem 0; }
-  #facilities { padding-top: 4.6rem; }
+  #facilities,
+  #documents { padding-top: 4.6rem; }
   .container { padding: 0 1.25rem; }
   .hero { padding: 3rem 1.25rem 3.2rem; }
   .hero-badge.badge-top { left: 0; }
