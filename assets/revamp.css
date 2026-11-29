@@ -648,6 +648,31 @@ section {
   background: var(--cream-deep);
 }
 
+/* Button centred on the seam between two sections */
+#services {
+  position: relative;
+}
+
+.seam-action {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transform: translateY(50%);
+  display: flex;
+  justify-content: center;
+  padding: 0 1.25rem;
+  z-index: 5;
+}
+
+.seam-action .btn {
+  text-align: center;
+}
+
+#facilities {
+  padding-top: 6rem;
+}
+
 .section-head {
   max-width: 780px;
   margin: 0 auto 2.8rem;
@@ -1926,6 +1951,7 @@ section {
   .trust-item + .trust-item { border-left: 0; border-top: 1px solid rgba(250, 244, 236, 0.18); padding-top: 0.9rem; }
   .trust-inner { flex-direction: column; }
   .section { padding: 3.2rem 0; }
+  #facilities { padding-top: 4.6rem; }
   .container { padding: 0 1.25rem; }
   .hero { padding: 3rem 1.25rem 3.2rem; }
   .hero-badge.badge-top { left: 0; }
